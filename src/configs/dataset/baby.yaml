@@ -15,4 +15,4 @@ user_graph_dict_file: 'user_graph_dict.npy'
 
 field_separator: "\t"
 
-dropout: 0.001
+
